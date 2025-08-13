@@ -1,0 +1,87 @@
+.ear {
+     height: 500px;
+     width: 500px;
+     border: 5px solid chocolate;
+     position: relative;
+     top: 50px;
+     margin: 50px auto;
+    }
+    .earleft1{
+        display: flex;
+       justify-content: space-around;
+       margin-top: 30px;    
+        
+    }
+    .earleft {
+    height: 250px;
+    width: 100px;
+    background-color: chocolate;
+    margin-left: 40px;
+    border-radius:50%; 
+}
+.earright {
+    height: 250px;
+    width: 100px;
+    background-color: chocolate;
+    border-radius:50%;
+      top: 40px;
+    }
+
+.face{
+      width: 400px;
+      height: 400px;
+      background-color:chocolate;
+      border-radius: 50%;
+      position: relative;
+      display: flex;
+      margin: 50px auto;
+      margin-top: -200px;
+      margin-left: 70px;
+      
+}
+.eye{
+    display:flex ;
+    margin-left:90px ;
+    margin-top: 80px;
+    gap: 50px;
+
+}
+
+.beye{
+    height: 50px;
+    width: 30px;
+    background-color: black;
+    border-radius: 50%;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+.nose {
+      width: 200px;
+      height: 100px;
+      background:wheat;
+      position: absolute;
+      top: 200px;
+      left: 110px;
+      clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+      border-radius: 50%;
+      align-items: center;
+    }
+   .note {
+      width: 20px;
+      height: 20px;
+      background:black;
+      position: absolute;
+      top: 0px;
+      left: 90px;
+      border-radius: 50px;
+      align-items: center;
+    }
+    .mou1{
+      width: 60px;
+      height: 7px;
+      background-color: black;
+      position: absolute;
+      top: 70px;
+      left: 70px;
+      border-radius: 70%;
+    }
